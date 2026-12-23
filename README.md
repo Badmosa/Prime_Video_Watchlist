@@ -44,15 +44,23 @@ The app has two classes.
 
 ## How to run
 
-1. Save the code as `watchlist.py`
-2. Open your terminal in the same folder
-3. Run:
-
 ```bash
-python watchlist.py
+git clone https://github.com/Badmosa/Prime_Video_Watchlist.git
+cd Prime_Video_Watchlist
+python prime.py
 ```
 
-## Code
+It needs Python 3.9 or newer and no extra packages.
+
+You can also use the classes in your own code. Importing the file does not run the example:
+
+```python
+from prime import Movie, Watchlist
+```
+
+## Example
+
+This is the example that runs in `prime.py`:
 
 ```python
 watchlist = Watchlist()
