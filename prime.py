@@ -1,28 +1,6 @@
 # Building a Prime Video Watchlist App with Classes & Objects
 
 class Movie:
-    def __init__(self, title):
-        self.title = title
-        self.watched = False
-
-    def mark_watched(self):
-        self.watched = True
-
-
-class Watchlist:
-    def __init__(self):
-        self.movies = []
-
-    def add_movie(self, movie):
-        self.movies.append(movie)
-
-
-    def show_unwatched(self):
-        for movie in self.movies:
-            if not movie.watched:
-                print(movie.title)
-
-class Movie:
     def __init__(self, title: str):
         self.title = title
         self.watched = False
@@ -78,8 +56,3 @@ if __name__ == "__main__":
     print("\nWatched:")
     for movie in watchlist.get_watched():
         print(movie)
-movie = Movie("Data Movie by Baraa")
-watchlist = Watchlist()
-
-watchlist.add_movie(movie)
-watchlist.get_unwatched()
